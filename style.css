@@ -1,0 +1,94 @@
+.main {
+}
+
+.main2 {
+  display: flex;
+}
+
+.image {
+  height: 600px;
+  width: 600px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.discription {
+  width: 600px;
+  height: 400px;
+  text-align: center;
+  margin: 100px 0 0 200px;
+  padding: ;
+  text-transform: capitalize;
+}
+.image img {
+  width: 100%;
+  width: 100%;
+  border-radius: 50px;
+  margin: 50px;
+}
+.discription h1 {
+  font-size: 40px;
+}
+.discription p {
+  font-style: italic;
+}
+
+
+.navi{
+
+}
+
+.navi button{height: 50px;
+width: 100px;
+background: rgb(23, 147, 116);
+border:3px dotted rgb(220, 220, 220);
+border-radius: 30px;
+color: rgb(204, 255, 0);
+font-size: 20px;
+text-transform:capitalize;
+font-weight: bold;
+}
+
+/* button:hover{ background-color: rgb(182, 180, 200);
+transform: rotate(20dgr);} */
+
+.navi:hover button{background-color: aquamarine;
+color: rgb(231, 64, 18);
+}
+
+
+/*  tree next part */
+
+
+.next1{display: flex;
+
+
+}
+
+
+.comment{height: 400px; }
+
+.comment p{font-style: italic; font-weight: bold;
+}
+
+.comment h1{font-size: 50px;color: rgb(31, 201, 201);
+}
+
+.tree button{height: 60px;
+width:100px;
+border:3px dotted rgb(95, 255, 47);
+border-radius: 30px;
+background-color: aquamarine;
+color: rgb(188, 30, 30);
+margin-right: 260px;
+margin-top: 20px;
+float: right;
+font-size: 20px;
+font-weight: bold;
+
+}
+
+a:hover button{color: rgb(18, 209, 30);background-color: blanchedalmond;
+}
+
